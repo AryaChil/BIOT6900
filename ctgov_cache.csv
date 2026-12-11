@@ -1,0 +1,601 @@
+nct,status,whyStopped,phase,enrollment,sponsor
+NCT01593488,UNKNOWN,,PHASE2,31.0,"National Cancer Institute, Naples"
+NCT01769911,WITHDRAWN,,NA,0.0,Fred Hutchinson Cancer Center
+NCT01688752,WITHDRAWN,Funding unavailable,NA,0.0,University of Minnesota
+NCT00357565,COMPLETED,,PHASE2,34.0,"Masonic Cancer Center, University of Minnesota"
+NCT00558675,COMPLETED,,PHASE1;PHASE2,6.0,"Mirror Biologics, Inc."
+NCT01380587,COMPLETED,,NA,25.0,Hospital Universitario Dr. Jose E. Gonzalez
+NCT00301912,WITHDRAWN,Withdrawn because study never opened to accrual,PHASE2,0.0,"University of California, San Francisco"
+NCT05626400,RECRUITING,,NA,100.0,"Hebei Senlang Biotechnology Inc., Ltd."
+NCT06626893,UNKNOWN,,NA,100.0,Azienda Ospedaliero-Universitaria di Parma
+NCT00002816,COMPLETED,,PHASE3,120.0,Children's Oncology Group
+NCT05212584,UNKNOWN,,PHASE1,24.0,iCell Gene Therapeutics
+NCT00004002,COMPLETED,,PHASE1,,NYU Langone Health
+NCT00053053,COMPLETED,,PHASE3,472.0,Radiation Therapy Oncology Group
+NCT05381181,UNKNOWN,,PHASE1,20.0,Bioray Laboratories
+NCT02462265,SUSPENDED,,PHASE2,15.0,Oshadi Drug Administration
+NCT04173988,UNKNOWN,,EARLY_PHASE1,6.0,Children's Hospital of Fudan University
+NCT07564453,RECRUITING,,PHASE2,101.0,The First Affiliated Hospital of Soochow University
+NCT02256137,ACTIVE_NOT_RECRUITING,,NA,1564.0,St. Jude Children's Research Hospital
+NCT05931757,NOT_YET_RECRUITING,,PHASE2,22.0,The First Affiliated Hospital of Soochow University
+NCT01564277,TERMINATED,low accrual,PHASE2,24.0,Roswell Park Cancer Institute
+NCT02185781,COMPLETED,,PHASE1,6.0,Gruppo Italiano Malattie EMatologiche dell'Adulto
+NCT07032181,NOT_YET_RECRUITING,,NA,93.0,Fenerbahce University
+NCT00957736,TERMINATED,study closed prematurely upon PI's departure from VICC,NA,252.0,Vanderbilt-Ingram Cancer Center
+NCT00983528,TERMINATED,Support withdrawn due to slow accrual,PHASE1;PHASE2,6.0,"University of California, San Diego"
+NCT00101231,TERMINATED,,PHASE1,88.0,National Cancer Institute (NCI)
+NCT03624530,UNKNOWN,,PHASE2;PHASE3,82.0,"Nanfang Hospital, Southern Medical University"
+NCT04732845,ACTIVE_NOT_RECRUITING,,PHASE1,18.0,Benjamin Tomlinson
+NCT07572136,RECRUITING,,PHASE1,57.0,National Cancer Institute (NCI)
+NCT07498465,WITHDRAWN,Other - Protocol moved to Withdrawn,PHASE1,0.0,Children's Oncology Group
+NCT02730312,COMPLETED,,PHASE1,120.0,"Xencor, Inc."
+NCT07566377,RECRUITING,,PHASE2,71.0,Memorial Sloan Kettering Cancer Center
+NCT00176475,TERMINATED,slow accrual,PHASE1,2.0,University of Medicine and Dentistry of New Jersey
+NCT00458744,WITHDRAWN,Study withdrawn because of toxicity reported on the adult phase 1 trial.,PHASE1,0.0,Children's Oncology Group
+NCT01527045,COMPLETED,,PHASE2,47.0,Fred Hutchinson Cancer Center
+NCT06398457,RECRUITING,,EARLY_PHASE1,8.0,Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins
+NCT00244829,COMPLETED,,PHASE1;PHASE2,,Fred Hutchinson Cancer Center
+NCT06550102,RECRUITING,,NA,1000.0,"University Children's Hospital, Zurich"
+NCT00044954,COMPLETED,,PHASE2,,University of Texas Southwestern Medical Center
+NCT00899951,TERMINATED,poor accrual,NA,2.0,Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins
+NCT05682131,RECRUITING,,PHASE4,210.0,Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University
+NCT01358253,COMPLETED,,PHASE4,100.0,Ruijin Hospital
+NCT05639179,UNKNOWN,,PHASE1;PHASE2,30.0,920th Hospital of Joint Logistics Support Force of People's Liberation Army of China
+NCT00458731,COMPLETED,,PHASE1,57.0,National Cancer Institute (NCI)
+NCT07400029,RECRUITING,,PHASE2,40.0,Memorial Sloan Kettering Cancer Center
+NCT00613457,COMPLETED,,PHASE3,2039.0,Associazione Italiana Ematologia Oncologia Pediatrica
+NCT04629430,COMPLETED,,NA,40.0,University of Virginia
+NCT01207388,COMPLETED,,PHASE2,116.0,Amgen Research (Munich) GmbH
+NCT02419469,TERMINATED,Slow Accrual,PHASE2,1.0,M.D. Anderson Cancer Center
+NCT06179524,RECRUITING,,PHASE2,100.0,Beijing Yongtai Ruike Biotechnology Company Ltd
+NCT02281279,WITHDRAWN,,PHASE1;PHASE2,0.0,Mayo Clinic
+NCT03110640,UNKNOWN,,PHASE1,20.0,First Affiliated Hospital of Wenzhou Medical University
+NCT01827579,COMPLETED,,PHASE1;PHASE2,37.0,"University College, London"
+NCT05519527,WITHDRAWN,0 patient accrual,PHASE1,0.0,M.D. Anderson Cancer Center
+NCT05206903,UNKNOWN,,NA,250.0,Pamukkale University
+NCT03267186,COMPLETED,,PHASE2,8.0,Andrew Rezvani
+NCT00324779,COMPLETED,,PHASE2,79.0,University Hospital Erlangen
+NCT01950286,COMPLETED,,NA,24.0,Region Örebro County
+NCT07108686,NOT_YET_RECRUITING,,NA,60.0,Assiut University
+NCT06395103,RECRUITING,,PHASE1;PHASE2,90.0,Merck Sharp & Dohme LLC
+NCT06927466,RECRUITING,,PHASE1,33.0,"Shanghai Pharmaceutical Group Biological Therapy Technology Co., Ltd."
+NCT05366569,RECRUITING,,NA,45.0,Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia
+NCT02099266,COMPLETED,,NA,15.0,University of Kansas Medical Center
+NCT00126477,COMPLETED,,NA,750.0,Fred Hutchinson Cancer Center
+NCT00664677,TERMINATED,Funding constraints,PHASE1,16.0,Erimos Pharmaceuticals
+NCT05895201,WITHDRAWN,PI has left IU with no plan to initiate study at IU,PHASE1;PHASE2,0.0,Indiana University
+NCT04179929,RECRUITING,,NA,300.0,PETHEMA Foundation
+NCT03884829,TERMINATED,Switch to oral formulation of CYC140 (plogosertib),PHASE1,7.0,"Cyclacel Pharmaceuticals, Inc."
+NCT01239875,COMPLETED,,EARLY_PHASE1,16.0,Mayo Clinic
+NCT05466175,UNKNOWN,,PHASE2,55.0,Chen Suning
+NCT04168788,COMPLETED,,NA,85.0,"University Hospital, Angers"
+NCT00004086,UNKNOWN,,PHASE1,,Garden State Cancer Center at the Center for Molecular Medicine and Immunology
+NCT00084695,UNKNOWN,,PHASE2,25.0,Milton S. Hershey Medical Center
+NCT00073931,COMPLETED,,PHASE2,25.0,Fred Hutchinson Cancer Center
+NCT00049686,COMPLETED,,PHASE1,,Vion Pharmaceuticals
+NCT00816283,COMPLETED,,PHASE1,5.0,City of Hope Medical Center
+NCT01116154,TERMINATED,Sponsor withdrew support for the study,PHASE1,30.0,City of Hope Medical Center
+NCT07644351,COMPLETED,,NA,37.0,Novartis Pharmaceuticals
+NCT00003729,TERMINATED,low accrual,PHASE2,13.0,European Organisation for Research and Treatment of Cancer - EORTC
+NCT02145039,TERMINATED,Replaced by another study.,NA,2.0,"Masonic Cancer Center, University of Minnesota"
+NCT00005596,COMPLETED,,PHASE3,1076.0,Children's Oncology Group
+NCT00719888,COMPLETED,,PHASE2,135.0,Fred Hutchinson Cancer Center
+NCT05201183,WITHDRAWN,insufficient staff and updates in standard practice have made it difficult to recruit participants,PHASE1;PHASE2,0.0,"Naoyuki G. Saito, M.D., Ph.D."
+NCT00411541,COMPLETED,,PHASE4,2600.0,International BFM Study Group
+NCT00321880,COMPLETED,,NA,40.0,Wake Forest University Health Sciences
+NCT01466179,COMPLETED,,PHASE2,225.0,Amgen Research (Munich) GmbH
+NCT06064903,RECRUITING,,PHASE1;PHASE2,26.0,Bambino Gesù Hospital and Research Institute
+NCT00651261,COMPLETED,,PHASE3,717.0,Alliance for Clinical Trials in Oncology
+NCT00996359,TERMINATED,Slow accrual,PHASE1,4.0,University of Medicine and Dentistry of New Jersey
+NCT00005946,COMPLETED,,PHASE1,,"University of Maryland, Baltimore"
+NCT06316427,RECRUITING,,PHASE1;PHASE2,80.0,Beijing GoBroad Hospital
+NCT06128070,RECRUITING,,PHASE2,40.0,City of Hope Medical Center
+NCT00682305,COMPLETED,,PHASE2,50.0,Universitätsklinikum Hamburg-Eppendorf
+NCT00416624,COMPLETED,,PHASE2,239.0,Mayo Clinic
+NCT07751588,NOT_YET_RECRUITING,,NA,25.0,"Institute of Hematology & Blood Diseases Hospital, China"
+NCT06649422,NOT_YET_RECRUITING,,NA,36.0,Shandong University
+NCT05565105,NOT_YET_RECRUITING,,PHASE2,50.0,Guenther Koehne
+NCT00376922,COMPLETED,,NA,65.0,Wake Forest University Health Sciences
+NCT00725062,TERMINATED,Slow accrual.,PHASE1,3.0,"Masonic Cancer Center, University of Minnesota"
+NCT00452374,COMPLETED,,PHASE1;PHASE2,48.0,M.D. Anderson Cancer Center
+NCT04887259,TERMINATED,The decision to discontinue LAVA-051clinical trial follows a recent review of the competitive landscape that has continued to evolve (Business decision). The decision is not due to safety concerns.,PHASE1,16.0,Lava Therapeutics
+NCT05763290,ACTIVE_NOT_RECRUITING,,NA,125.0,St. Jude Children's Research Hospital
+NCT04233346,COMPLETED,,PHASE2,93.0,Otsuka Beijing Research Institute
+NCT06863259,RECRUITING,,PHASE1,28.0,"Children's Hospital Medical Center, Cincinnati"
+NCT00104923,COMPLETED,,PHASE1,29.0,California Cancer Consortium
+NCT01111396,UNKNOWN,,NA,10.0,Technische Universität Dresden
+NCT04888468,COMPLETED,,PHASE1,9.0,"Chongqing Precision Biotech Co., Ltd"
+NCT00002750,COMPLETED,,PHASE1,6.0,Duke University
+NCT07539610,NOT_YET_RECRUITING,,PHASE1,9.0,"Institute of Hematology & Blood Diseases Hospital, China"
+NCT01077440,TERMINATED,PI leaving institution,NA,24.0,Vanderbilt University
+NCT07529223,NOT_YET_RECRUITING,,NA,20.0,Centre Hospitalier Universitaire de Nice
+NCT00349596,COMPLETED,,PHASE1,40.0,M.D. Anderson Cancer Center
+NCT00085176,COMPLETED,,NA,286.0,Children's Oncology Group
+NCT05320380,WITHDRAWN,Withdrawn per CS0150757,PHASE1;PHASE2,0.0,Children's Oncology Group
+NCT01424982,ACTIVE_NOT_RECRUITING,,PHASE2,88.0,M.D. Anderson Cancer Center
+NCT00165087,TERMINATED,Terminated by IRB for continuing review,PHASE3,491.0,Dana-Farber Cancer Institute
+NCT04262843,ACTIVE_NOT_RECRUITING,,PHASE2,33.0,City of Hope Medical Center
+NCT07597590,NOT_YET_RECRUITING,,NA,20.0,Fundación para la Investigación Biosanitaria del Principado de Asturias
+NCT07356960,NOT_YET_RECRUITING,,NA,103.0,Gruppo Italiano Malattie EMatologiche dell'Adulto
+NCT00003243,COMPLETED,,PHASE1,,Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins
+NCT03575325,COMPLETED,,PHASE2,11.0,H. Lee Moffitt Cancer Center and Research Institute
+NCT03366350,UNKNOWN,,PHASE1;PHASE2,50.0,"Wuhan Sian Medical Technology Co., Ltd"
+NCT07502118,RECRUITING,,PHASE2;PHASE3,40.0,Health Institutes of Turkey
+NCT05291390,SUSPENDED,Change of protocol,PHASE2,200.0,"Armaceutica, Inc."
+NCT00006040,COMPLETED,,PHASE1,,Memorial Sloan Kettering Cancer Center
+NCT01196013,COMPLETED,,PHASE1,7.0,"Genzyme, a Sanofi Company"
+NCT00003217,COMPLETED,,PHASE1,20.0,Children's Oncology Group
+NCT06206174,RECRUITING,,PHASE1;PHASE2,30.0,"Shenzhen TargetRx Co., Ltd."
+NCT00438178,COMPLETED,,PHASE1,44.0,Gemin X
+NCT02722668,COMPLETED,,PHASE2,15.0,"Masonic Cancer Center, University of Minnesota"
+NCT02338050,TERMINATED,,PHASE2,1.0,Center for International Blood and Marrow Transplant Research
+NCT05321940,WITHDRAWN,Investigator decision,PHASE1,0.0,"Juan C. Ramos, MD"
+NCT06600568,RECRUITING,,NA,120.0,Istituto Oncologico Veneto IRCCS
+NCT06771830,RECRUITING,,NA,30000.0,"University of Wisconsin, Madison"
+NCT05995028,NOT_YET_RECRUITING,,PHASE1,30.0,Shenzhen Geno-Immune Medical Institute
+NCT04848064,RECRUITING,,PHASE1,12.0,John Reneau
+NCT01720264,COMPLETED,,PHASE2,15.0,Sherif S. Farag
+NCT05887167,RECRUITING,,PHASE1,20.0,"Joshua Sasine, MD, PhD"
+NCT00114257,COMPLETED,,PHASE1,36.0,National Cancer Institute (NCI)
+NCT07403630,RECRUITING,,NA,300.0,Azienda Ospedaliero-Universitaria di Parma
+NCT00740467,UNKNOWN,,PHASE2,50.0,Institut Paoli-Calmettes
+NCT00005593,COMPLETED,,PHASE1,31.0,Case Comprehensive Cancer Center
+NCT04843514,COMPLETED,,NA,765.0,Aarhus University Hospital
+NCT00390793,COMPLETED,,PHASE2,107.0,M.D. Anderson Cancer Center
+NCT00045006,COMPLETED,,PHASE1,,Memorial Sloan Kettering Cancer Center
+NCT06902025,NOT_YET_RECRUITING,,NA,24.0,He Huang
+NCT05613348,WITHDRAWN,The company failed to provide corresponding CART services.,PHASE1;PHASE2,0.0,Zhujiang Hospital
+NCT07523555,RECRUITING,,PHASE1;PHASE2,96.0,Beijing Biotech
+NCT05495035,RECRUITING,,PHASE1,19.0,"Institute of Hematology & Blood Diseases Hospital, China"
+NCT05127148,UNKNOWN,,NA,100.0,Grupo Argentino de Tratamiento de la Leucemia Aguda
+NCT00345826,COMPLETED,,PHASE1,19.0,Jonsson Comprehensive Cancer Center
+NCT07890025,NOT_YET_RECRUITING,,PHASE1;PHASE2,30.0,Hospital Universitario Dr. Jose E. Gonzalez
+NCT00796068,COMPLETED,,PHASE2,130.0,Fred Hutchinson Cancer Center
+NCT01616238,COMPLETED,,PHASE2,126.0,"University College, London"
+NCT01491958,COMPLETED,,PHASE2,40.0,Ohio State University Comprehensive Cancer Center
+NCT00078858,COMPLETED,,PHASE1;PHASE2,37.0,Fred Hutchinson Cancer Center
+NCT01066468,TERMINATED,,PHASE1,3.0,Novartis Pharmaceuticals
+NCT00057811,COMPLETED,,PHASE2,97.0,Children's Oncology Group
+NCT00944008,TERMINATED,,PHASE3,7.0,PETHEMA Foundation
+NCT00238433,COMPLETED,,PHASE2,37.0,OHSU Knight Cancer Institute
+NCT01139151,COMPLETED,,PHASE1,31.0,M.D. Anderson Cancer Center
+NCT00474929,COMPLETED,,PHASE1;PHASE2,103.0,Mayo Clinic
+NCT04008394,UNKNOWN,,PHASE1,50.0,"Union Hospital, Tongji Medical College, Huazhong University of Science and Technology"
+NCT05621629,COMPLETED,,NA,108.0,Shengjing Hospital
+NCT05776134,AVAILABLE,,NA,,"Kite, A Gilead Company"
+NCT05559450,UNKNOWN,,PHASE2,80.0,The First Affiliated Hospital of Soochow University
+NCT00095797,COMPLETED,,PHASE1,60.0,National Cancer Institute (NCI)
+NCT02639559,COMPLETED,,PHASE2,50.0,Washington University School of Medicine
+NCT03677596,COMPLETED,,PHASE4,102.0,Pfizer
+NCT00619645,COMPLETED,,PHASE2,8.0,"University of California, Davis"
+NCT04526795,TERMINATED,Administratively Complete,PHASE1,19.0,M.D. Anderson Cancer Center
+NCT01660607,COMPLETED,,PHASE1;PHASE2,68.0,Stanford University
+NCT03655587,COMPLETED,,NA,27.0,Children's Hospitals and Clinics of Minnesota
+NCT05433532,COMPLETED,,PHASE2,20.0,The First Affiliated Hospital of Soochow University
+NCT04334993,UNKNOWN,,PHASE2,110.0,Israeli Medical Association
+NCT00253552,TERMINATED,Terminated at request of PI as study was outdated.,NA,4.0,OHSU Knight Cancer Institute
+NCT04785833,UNKNOWN,,NA,20.0,"PersonGen BioTherapeutics (Suzhou) Co., Ltd."
+NCT03272633,TERMINATED,Lack of enrollment,EARLY_PHASE1,2.0,"Rutgers, The State University of New Jersey"
+NCT01016990,UNKNOWN,,PHASE2,52.0,Auxilio Mutuo Cancer Center
+NCT06325280,RECRUITING,,NA,20.0,University of Alberta
+NCT02660762,UNKNOWN,,PHASE2,100.0,Sun Yat-sen University
+NCT00006368,COMPLETED,,PHASE1,60.0,Novartis Pharmaceuticals
+NCT03902197,UNKNOWN,,PHASE2,50.0,"Xuanwu Hospital, Beijing"
+NCT04610918,COMPLETED,,NA,70.0,The Hospital for Sick Children
+NCT02518750,TERMINATED,Due to slow accrual,PHASE2,3.0,St. Jude Children's Research Hospital
+NCT07562568,NOT_YET_RECRUITING,,PHASE2,160.0,The First Affiliated Hospital of Soochow University
+NCT02799550,UNKNOWN,,PHASE1,10.0,The Affiliated Hospital of the Chinese Academy of Military Medical Sciences
+NCT03192397,ACTIVE_NOT_RECRUITING,,PHASE1;PHASE2,35.0,Roswell Park Cancer Institute
+NCT00988013,COMPLETED,,NA,14.0,University of Illinois Chicago
+NCT04916860,UNKNOWN,,NA,100.0,"Hebei Senlang Biotechnology Inc., Ltd."
+NCT05849792,COMPLETED,,NA,80.0,University of Cadiz
+NCT01295463,UNKNOWN,,NA,96.0,Institut Català d'Oncologia
+NCT04307576,RECRUITING,,PHASE3,6430.0,Mats Heyman
+NCT03984968,ACTIVE_NOT_RECRUITING,,PHASE1;PHASE2,40.0,The First Affiliated Hospital of Soochow University
+NCT00006008,COMPLETED,,PHASE2,,Eastern Cooperative Oncology Group
+NCT04637113,COMPLETED,,NA,300.0,KK Women's and Children's Hospital
+NCT03825718,COMPLETED,,EARLY_PHASE1,29.0,Hebei Yanda Ludaopei Hospital
+NCT07674823,NOT_YET_RECRUITING,,PHASE1,18.0,M.D. Anderson Cancer Center
+NCT01034475,COMPLETED,,PHASE1,26.0,Wake Forest University Health Sciences
+NCT00098839,COMPLETED,,PHASE1;PHASE2,134.0,Children's Oncology Group
+NCT04264039,UNKNOWN,,EARLY_PHASE1,30.0,Xinqiao Hospital of Chongqing
+NCT07717164,NOT_YET_RECRUITING,,NA,51.0,Miltenyi Biomedicine GmbH
+NCT00061581,COMPLETED,,PHASE2,14.0,"National Heart, Lung, and Blood Institute (NHLBI)"
+NCT02028039,WITHDRAWN,,PHASE2,0.0,M.D. Anderson Cancer Center
+NCT00008164,UNKNOWN,,PHASE2,30.0,Herbert Irving Comprehensive Cancer Center
+NCT06005337,COMPLETED,,NA,174.0,University of Alberta
+NCT04401267,COMPLETED,,PHASE2,51.0,St. Jude Children's Research Hospital
+NCT00410657,COMPLETED,,PHASE2,53.0,Fred Hutchinson Cancer Center
+NCT01991457,COMPLETED,,PHASE2,19.0,University of Alabama at Birmingham
+NCT00724360,TERMINATED,Difficulties of recruitment,PHASE2,15.0,Nantes University Hospital
+NCT00003396,COMPLETED,,PHASE2,42.0,"University of Maryland, Baltimore"
+NCT03333486,TERMINATED,Futility analysis determined closure,PHASE2,31.0,Roswell Park Cancer Institute
+NCT00801346,COMPLETED,,NA,224.0,Vanderbilt University Medical Center
+NCT00797810,UNKNOWN,,PHASE4,25.0,University of Bologna
+NCT01697020,COMPLETED,,PHASE1,70.0,Nova Laboratories Limited
+NCT00304018,COMPLETED,,PHASE1,5.0,"University of California, San Francisco"
+NCT00096135,COMPLETED,,NA,168.0,Children's Oncology Group
+NCT06410586,COMPLETED,,NA,57.0,Jaseng Medical Foundation
+NCT00445497,UNKNOWN,,PHASE3,400.0,Clatterbridge Centre for Oncology
+NCT00053768,COMPLETED,,PHASE3,392.0,German High-Grade Non-Hodgkin's Lymphoma Study Group
+NCT04794296,RECRUITING,,NA,500.0,French Africa Pediatric Oncology Group
+NCT06578546,UNKNOWN,,PHASE2,30.0,The First Affiliated Hospital of Soochow University
+NCT05303155,UNKNOWN,,NA,40.0,Hallym University Kangnam Sacred Heart Hospital
+NCT01158885,TERMINATED,Study terminated for lack of accrual.,PHASE2,2.0,Therapeutic Advances in Childhood Leukemia Consortium
+NCT02981784,COMPLETED,,NA,184.0,Hospices Civils de Lyon
+NCT03067584,COMPLETED,,NA,4.0,St. Jude Children's Research Hospital
+NCT05326984,UNKNOWN,,NA,20.0,Hospital General de Mexico
+NCT04501614,TERMINATED,"Phase 1 enrollment was terminated due to dose-limiting toxicities, thus the study was terminated by Sponsor.",PHASE1;PHASE2,11.0,Takeda
+NCT07784309,ENROLLING_BY_INVITATION,,PHASE1,13.0,"Institute of Hematology & Blood Diseases Hospital, China"
+NCT00002499,UNKNOWN,,PHASE2;PHASE3,,Grupo Argentino de Tratamiento de la Leucemia Aguda
+NCT05645133,TERMINATED,PI relocated to another institution,NA,93.0,HemoSonics LLC
+NCT06845592,RECRUITING,,NA,51.0,University Of Perugia
+NCT05928104,COMPLETED,,NA,15.0,University of East Anglia
+NCT00005804,COMPLETED,,PHASE2,,Fred Hutchinson Cancer Center
+NCT07809984,NOT_YET_RECRUITING,,NA,206.0,Wake Forest University Health Sciences
+NCT04440267,RECRUITING,,PHASE2,50.0,"Institute of Hematology & Blood Diseases Hospital, China"
+NCT00949052,TERMINATED,Low accrual,NA,1000.0,Vanderbilt-Ingram Cancer Center
+NCT07585734,WITHDRAWN,drug-associated adverse reactions,PHASE1;PHASE2,0.0,"Institute of Hematology & Blood Diseases Hospital, China"
+NCT01334060,COMPLETED,,PHASE2,23.0,University Hospital Southampton NHS Foundation Trust
+NCT00823524,COMPLETED,,PHASE1;PHASE2,47.0,Asan Medical Center
+NCT06777979,RECRUITING,,PHASE1,30.0,St. Jude Children's Research Hospital
+NCT02300961,COMPLETED,,NA,17.0,Stanford University
+NCT06338020,COMPLETED,,NA,62.0,Cairo University
+NCT05663827,COMPLETED,,PHASE3,6.0,Yi-Lun Wang
+NCT04688983,UNKNOWN,,PHASE2,180.0,Cardiff University
+NCT00171223,COMPLETED,,PHASE2,532.0,Novartis Pharmaceuticals
+NCT00192673,UNKNOWN,,PHASE4,85.0,Nordic Society for Pediatric Hematology and Oncology
+NCT01523782,COMPLETED,,PHASE2,30.0,ERYtech Pharma
+NCT00089141,TERMINATED,Low probability of positive outcome,PHASE3,151.0,"Martin, Paul"
+NCT00795886,COMPLETED,,PHASE2,63.0,University of Utah
+NCT00569283,COMPLETED,,PHASE1,18.0,Asan Medical Center
+NCT00410423,COMPLETED,,PHASE1;PHASE2,55.0,Sidney Kimmel Comprehensive Cancer Center at Thomas Jefferson University
+NCT00003861,ACTIVE_NOT_RECRUITING,,NA,840.0,Alliance for Clinical Trials in Oncology
+NCT07919470,NOT_YET_RECRUITING,,NA,180.0,Peking University People's Hospital
+NCT05962905,COMPLETED,,NA,110.0,Medtronic - MITG
+NCT00167180,TERMINATED,Accrual Goal Met,PHASE2,57.0,"Masonic Cancer Center, University of Minnesota"
+NCT00378781,WITHDRAWN,Study withdrawn.,NA,0.0,M.D. Anderson Cancer Center
+NCT07320534,TERMINATED,Interim analysis showed no significant benefit of levofloxacin. Prolonged antibiotic use may increase adverse effects and resistance. Limited funding and the approaching end of the study period also supported early termination.,PHASE4,49.0,Gadjah Mada University
+NCT03888534,WITHDRAWN,Business decision (no safety or efficacy concerns),PHASE1,0.0,"Millennium Pharmaceuticals, Inc."
+NCT06291428,RECRUITING,,NA,50.0,Hospital Regional de Alta Especialidad del Bajio
+NCT02847130,COMPLETED,,NA,530.0,Children's Oncology Group
+NCT04340167,COMPLETED,,PHASE2,14.0,Beijing Boren Hospital
+NCT06412692,UNKNOWN,,NA,72.0,Izmir Katip Celebi University
+NCT02611492,UNKNOWN,,PHASE3,265.0,Assistance Publique - Hôpitaux de Paris
+NCT06237192,RECRUITING,,NA,200.0,"National Research Center for Hematology, Russia"
+NCT01685411,TERMINATED,,NA,5.0,"Masonic Cancer Center, University of Minnesota"
+NCT04199637,COMPLETED,,NA,15.0,National Yang Ming Chiao Tung University
+NCT00002812,COMPLETED,,PHASE3,2078.0,Children's Oncology Group
+NCT01305200,COMPLETED,,PHASE3,226.0,Children's Oncology Group
+NCT06849401,NOT_YET_RECRUITING,,EARLY_PHASE1,9.0,Shanghai Jiao Tong University School of Medicine
+NCT02089230,TERMINATED,The trial was terminated due to slow accrual,PHASE1;PHASE2,19.0,M.D. Anderson Cancer Center
+NCT01816230,COMPLETED,,PHASE1;PHASE2,36.0,Gamida Cell ltd
+NCT01326728,TERMINATED,A replacement protocol was created to replace this current version of protocol.,NA,56.0,National Cancer Institute (NCI)
+NCT00199108,COMPLETED,,PHASE2;PHASE3,20.0,Goethe University
+NCT07483476,RECRUITING,,NA,205.0,Assistance Publique - Hôpitaux de Paris
+NCT02931110,TERMINATED,Business reasons,PHASE1,5.0,Incuron
+NCT03314974,RECRUITING,,PHASE2,300.0,"Masonic Cancer Center, University of Minnesota"
+NCT02197650,NO_LONGER_AVAILABLE,,NA,,ERYtech Pharma
+NCT01363297,COMPLETED,,PHASE2,72.0,Pfizer
+NCT01085617,COMPLETED,,NA,,"University College, London"
+NCT00085150,COMPLETED,,PHASE1,40.0,National Cancer Institute (NCI)
+NCT05832125,UNKNOWN,,NA,80.0,Versailles Hospital
+NCT01518517,COMPLETED,,PHASE2;PHASE3,85.0,ERYtech Pharma
+NCT06035497,ACTIVE_NOT_RECRUITING,,PHASE1;PHASE2,83.0,Bristol-Myers Squibb
+NCT00594308,TERMINATED,Treatment ineffective,NA,10.0,Indiana University
+NCT07840976,NOT_YET_RECRUITING,,PHASE2,22.0,"Institute of Hematology & Blood Diseases Hospital, China"
+NCT00521430,COMPLETED,,NA,30.0,Asan Medical Center
+NCT00898469,COMPLETED,,NA,671.0,Children's Oncology Group
+NCT00863369,COMPLETED,,PHASE1;PHASE2,33.0,City of Hope Medical Center
+NCT00995137,COMPLETED,,PHASE1,14.0,St. Jude Children's Research Hospital
+NCT00388895,COMPLETED,,PHASE2,35.0,PETHEMA Foundation
+NCT03372642,COMPLETED,,NA,60.0,I.R.C.C.S Ospedale Galeazzi-Sant'Ambrogio
+NCT00964873,COMPLETED,,PHASE1,29.0,Synta Pharmaceuticals Corp.
+NCT03123939,COMPLETED,,PHASE3,69.0,Novartis Pharmaceuticals
+NCT07312630,RECRUITING,,EARLY_PHASE1,19.0,"PersonGen BioTherapeutics (Suzhou) Co., Ltd."
+NCT01142427,COMPLETED,,NA,17463.0,Children's Oncology Group
+NCT06427330,UNKNOWN,,PHASE2,21.0,"Institute of Hematology & Blood Diseases Hospital, China"
+NCT00004239,TERMINATED,poor accrual,PHASE1,10.0,Alliance for Clinical Trials in Oncology
+NCT00271063,UNKNOWN,,PHASE1;PHASE2,34.0,Callisto Pharmaceuticals
+NCT06712121,RECRUITING,,PHASE2,28.0,Seoul National University Hospital
+NCT00005606,COMPLETED,,PHASE2,,Northwestern University
+NCT03856216,TERMINATED,\<75% participation,PHASE2,15.0,M.D. Anderson Cancer Center
+NCT04888741,RECRUITING,,PHASE2,400.0,University of Birmingham
+NCT00046683,COMPLETED,,PHASE3,284.0,"Genzyme, a Sanofi Company"
+NCT00004105,COMPLETED,,PHASE1;PHASE2,,NYU Langone Health
+NCT05310591,RECRUITING,,PHASE1;PHASE2,26.0,Assistance Publique - Hôpitaux de Paris
+NCT03301168,ACTIVE_NOT_RECRUITING,,PHASE1;PHASE2,120.0,Bellicum Pharmaceuticals
+NCT06559189,RECRUITING,,PHASE1,53.0,"University of Colorado, Denver"
+NCT00365768,COMPLETED,,PHASE2,56.0,Columbia University
+NCT00005950,TERMINATED,Administratively complete.,PHASE2,111.0,National Cancer Institute (NCI)
+NCT04532268,UNKNOWN,,EARLY_PHASE1,72.0,Zhejiang University
+NCT04604691,UNKNOWN,,PHASE1,20.0,Seoul National University Hospital
+NCT01158274,COMPLETED,,PHASE1,30.0,National Cancer Institute (NCI)
+NCT04000698,UNKNOWN,,PHASE3,25.0,"Federal Research Institute of Pediatric Hematology, Oncology and Immunology"
+NCT04872790,ACTIVE_NOT_RECRUITING,,PHASE1,20.0,OHSU Knight Cancer Institute
+NCT05939791,COMPLETED,,NA,29.0,Comenius University
+NCT03109093,COMPLETED,,PHASE2,83.0,Goethe University
+NCT00002532,UNKNOWN,,PHASE2,,Hannover Medical School
+NCT05858593,COMPLETED,,NA,32.0,University of Georgia
+NCT00243087,COMPLETED,,PHASE1,41.0,Boehringer Ingelheim
+NCT04482894,ACTIVE_NOT_RECRUITING,,NA,105.0,University of Virginia
+NCT05457556,ACTIVE_NOT_RECRUITING,,PHASE3,66.0,Children's Oncology Group
+NCT01649622,WITHDRAWN,,PHASE2,0.0,M.D. Anderson Cancer Center
+NCT00544466,ACTIVE_NOT_RECRUITING,,PHASE1;PHASE2,75.0,City of Hope Medical Center
+NCT00388531,COMPLETED,,PHASE2,10.0,PETHEMA Foundation
+NCT07361029,RECRUITING,,PHASE1,24.0,King Faisal Specialist Hospital & Research Center
+NCT02588456,TERMINATED,This study was terminated due to lack of efficacy,PHASE1,5.0,University of Pennsylvania
+NCT06578351,COMPLETED,,NA,60.0,"Danone Asia Pacific Holdings Pte, Ltd."
+NCT05026229,UNKNOWN,,NA,60.0,First Affiliated Hospital Xi'an Jiaotong University
+NCT07705178,RECRUITING,,NA,180.0,University of Erlangen-Nürnberg Medical School
+NCT06551584,RECRUITING,,PHASE1,24.0,Stanford University
+NCT00134004,COMPLETED,,PHASE2,210.0,Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins
+NCT00566566,UNKNOWN,,NA,150.0,Sheba Medical Center
+NCT00002705,COMPLETED,,PHASE1,3.0,National Cancer Institute (NCI)
+NCT00002547,COMPLETED,,PHASE2,280.0,Barbara Ann Karmanos Cancer Institute
+NCT00536601,COMPLETED,,NA,174.0,Roswell Park Cancer Institute
+NCT02208037,COMPLETED,,PHASE2,279.0,"National Heart, Lung, and Blood Institute (NHLBI)"
+NCT03414775,COMPLETED,,NA,32.0,University of Pittsburgh
+NCT05480501,UNKNOWN,,EARLY_PHASE1,9.0,"Beijing Immunochina Medical Science & Technology Co., Ltd."
+NCT00002756,COMPLETED,,PHASE2,221.0,Children's Oncology Group
+NCT02010931,COMPLETED,,NA,310.0,Amgen
+NCT00028730,COMPLETED,,PHASE2,25.0,Memorial Sloan Kettering Cancer Center
+NCT00155844,UNKNOWN,,NA,30.0,National Taiwan University Hospital
+NCT00131053,UNKNOWN,,PHASE2,120.0,Japan Adult Leukemia Study Group
+NCT04532281,UNKNOWN,,EARLY_PHASE1,120.0,Zhejiang University
+NCT00003728,UNKNOWN,,PHASE3,1500.0,European Organisation for Research and Treatment of Cancer - EORTC
+NCT06598722,RECRUITING,,PHASE2,206.0,"Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine"
+NCT02914977,COMPLETED,,PHASE1,18.0,Tara Lin
+NCT07109219,RECRUITING,,PHASE1;PHASE2,83.0,AstraZeneca
+NCT03279900,COMPLETED,,NA,101.0,Universitas Indonesia
+NCT01324336,COMPLETED,,NA,40.0,Children's Mercy Hospital Kansas City
+NCT00770419,WITHDRAWN,Slow accrual,NA,0.0,"Rutgers, The State University of New Jersey"
+NCT00002488,UNKNOWN,,PHASE2,,Ottawa Regional Cancer Centre
+NCT00004157,COMPLETED,,PHASE2,,Fred Hutchinson Cancer Center
+NCT01307592,UNKNOWN,,PHASE2,70.0,Auxilio Mutuo Cancer Center
+NCT04746209,RECRUITING,,PHASE2,25.0,Medical College of Wisconsin
+NCT01167166,COMPLETED,,PHASE1;PHASE2,30.0,"Traws Pharma, Inc."
+NCT07008885,RECRUITING,,PHASE1;PHASE2,30.0,Chinese PLA General Hospital
+NCT02186860,UNKNOWN,,PHASE1,5.0,Affiliated Hospital to Academy of Military Medical Sciences
+NCT02083250,COMPLETED,,PHASE1,70.0,M.D. Anderson Cancer Center
+NCT00458250,COMPLETED,,PHASE1,10.0,Tehran University of Medical Sciences
+NCT00248547,COMPLETED,,NA,40.0,OHSU Knight Cancer Institute
+NCT00897325,COMPLETED,,NA,811.0,Children's Oncology Group
+NCT07971678,NOT_YET_RECRUITING,,PHASE2,30.0,Fred Hutchinson Cancer Center
+NCT00499668,WITHDRAWN,slow accrual,NA,0.0,Vanderbilt-Ingram Cancer Center
+NCT00238368,COMPLETED,,PHASE2,59.0,Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins
+NCT04872478,RECRUITING,,PHASE1,50.0,"Meryx, Inc."
+NCT01403415,COMPLETED,,PHASE1,13.0,National Cancer Institute (NCI)
+NCT02647190,WITHDRAWN,,PHASE1,0.0,Memorial Sloan Kettering Cancer Center
+NCT07948733,RECRUITING,,PHASE1,18.0,Cellogen Therapeutics Pvt. Ltd.
+NCT07277504,NOT_YET_RECRUITING,,EARLY_PHASE1,50.0,The General Hospital of Western Theater Command
+NCT00900484,COMPLETED,,NA,458.0,SWOG Cancer Research Network
+NCT00392691,COMPLETED,,PHASE1,20.0,Swiss Cancer Institute
+NCT00003885,UNKNOWN,,PHASE2,60.0,Our Lady of Mercy Medical Center
+NCT02661035,COMPLETED,,PHASE2,156.0,"Masonic Cancer Center, University of Minnesota"
+NCT03160079,COMPLETED,,PHASE1;PHASE2,16.0,"University of California, San Diego"
+NCT00691015,COMPLETED,,PHASE2,48.0,Barbara Ann Karmanos Cancer Institute
+NCT00324324,TERMINATED,,PHASE3,240.0,OHSU Knight Cancer Institute
+NCT00008359,COMPLETED,,PHASE3,,Memorial Sloan Kettering Cancer Center
+NCT00354120,COMPLETED,,PHASE2;PHASE3,121.0,Gruppo Italiano Trapianto di Midollo Osseo
+NCT06904482,RECRUITING,,PHASE2,36.0,Case Comprehensive Cancer Center
+NCT00083213,COMPLETED,,PHASE1,25.0,Regeneron Pharmaceuticals
+NCT00313079,COMPLETED,,PHASE1,9.0,Steven E. Coutre
+NCT00782379,COMPLETED,,PHASE2,20.0,"Northside Hospital, Inc."
+NCT03971318,UNKNOWN,,NA,300.0,Sun Yat-sen University
+NCT01188798,COMPLETED,,PHASE3,6.0,St. Jude Children's Research Hospital
+NCT00902213,COMPLETED,,NA,122.0,St. Jude Children's Research Hospital
+NCT02146924,ACTIVE_NOT_RECRUITING,,PHASE1,71.0,City of Hope Medical Center
+NCT04480788,UNKNOWN,,PHASE1,9.0,"PersonGen BioTherapeutics (Suzhou) Co., Ltd."
+NCT00073918,COMPLETED,,PHASE2,111.0,Fred Hutchinson Cancer Center
+NCT03559413,COMPLETED,,PHASE1;PHASE2,30.0,University Children's Hospital Tuebingen
+NCT03128359,COMPLETED,,PHASE2,38.0,City of Hope Medical Center
+NCT05973162,UNKNOWN,,NA,30.0,Riphah International University
+NCT00852709,TERMINATED,Lack of accrual,PHASE1,35.0,Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins
+NCT05019144,COMPLETED,,NA,130.0,Medical University of South Carolina
+NCT06698003,RECRUITING,,PHASE2,134.0,Memorial Sloan Kettering Cancer Center
+NCT05592470,UNKNOWN,,NA,102.0,Assiut University
+NCT01300572,COMPLETED,,PHASE1,16.0,Fred Hutchinson Cancer Center
+NCT03114553,COMPLETED,,NA,1000.0,Duke University
+NCT00112619,TERMINATED,Slow accrual and company withdrawing support to supply the drug,PHASE1,19.0,Pediatric Brain Tumor Consortium
+NCT00002700,COMPLETED,,PHASE3,392.0,European Organisation for Research and Treatment of Cancer - EORTC
+NCT00658411,TERMINATED,Closed due to slow patient accrual,NA,5.0,Dana-Farber Cancer Institute
+NCT00003671,COMPLETED,,PHASE2,59.0,Children's Oncology Group
+NCT00152139,COMPLETED,,PHASE3,33.0,St. Jude Children's Research Hospital
+NCT01891981,TERMINATED,Ph I Exempt as it did not proceed to the Phase II terminated early by the supporter,PHASE1,16.0,M.D. Anderson Cancer Center
+NCT05745181,UNKNOWN,,PHASE2,20.0,The Affiliated Hospital of Xuzhou Medical University
+NCT02588092,TERMINATED,Slow enrollment,PHASE1,35.0,ADC Therapeutics S.A.
+NCT00133367,COMPLETED,,PHASE2,32.0,Massachusetts General Hospital
+NCT02706392,TERMINATED,Terminated due to slow accruals.,PHASE1,21.0,Fred Hutchinson Cancer Center
+NCT05560412,COMPLETED,,NA,69.0,"Clinica Universidad de Navarra, Universidad de Navarra"
+NCT06580301,RECRUITING,,PHASE1;PHASE2,46.0,Excyte Biopharma Ltd
+NCT00109707,COMPLETED,,PHASE1;PHASE2,507.0,Novartis Pharmaceuticals
+NCT00019513,COMPLETED,,PHASE1,108.0,National Institutes of Health Clinical Center (CC)
+NCT00027820,COMPLETED,,PHASE1;PHASE2,106.0,Fred Hutchinson Cancer Center
+NCT00004132,COMPLETED,,PHASE2,,Jonsson Comprehensive Cancer Center
+NCT02290132,UNKNOWN,,NA,63.0,"Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine"
+NCT06705530,COMPLETED,,PHASE1;PHASE2,58.0,"National Research Center for Hematology, Russia"
+NCT07499336,NOT_YET_RECRUITING,,NA,45.0,Aarhus University Hospital
+NCT00809276,COMPLETED,,PHASE1;PHASE2,92.0,Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins
+NCT03709719,ACTIVE_NOT_RECRUITING,,PHASE2,95.0,Assistance Publique - Hôpitaux de Paris
+NCT03378830,COMPLETED,,NA,319.0,McGill University Health Centre/Research Institute of the McGill University Health Centre
+NCT06247501,RECRUITING,,PHASE2,50.0,Seoul National University Hospital
+NCT05923112,COMPLETED,,NA,421.0,Pfizer
+NCT04060277,ACTIVE_NOT_RECRUITING,,PHASE2,7.0,City of Hope Medical Center
+NCT03286634,ACTIVE_NOT_RECRUITING,,PHASE2,60.0,National Hospital Organization Nagoya Medical Center
+NCT02566395,COMPLETED,,PHASE3,16.0,Northwell Health
+NCT00882011,UNKNOWN,,NA,100.0,Fondazione Italiana Linfomi - ETS
+NCT01300611,TERMINATED,,PHASE1,20.0,Tarix Pharmaceuticals
+NCT00003039,COMPLETED,,PHASE2,40.0,National Cancer Institute (NCI)
+NCT00281801,COMPLETED,,NA,168.0,Case Comprehensive Cancer Center
+NCT02981628,ACTIVE_NOT_RECRUITING,,PHASE2,80.0,Children's Oncology Group
+NCT03792256,COMPLETED,,PHASE1,12.0,Children's Oncology Group
+NCT01037556,UNKNOWN,,PHASE1;PHASE2,50.0,"Proacta, Incorporated"
+NCT03802695,RECRUITING,,PHASE1,300.0,"Orca Biosystems, Inc."
+NCT02303522,COMPLETED,,NA,207.0,Amgen
+NCT03564704,UNKNOWN,,PHASE2;PHASE3,80.0,"Nanfang Hospital, Southern Medical University"
+NCT07199855,ACTIVE_NOT_RECRUITING,,PHASE2,24.0,Zhejiang University
+NCT00558519,COMPLETED,,PHASE2,318.0,Alliance for Clinical Trials in Oncology
+NCT06799221,AVAILABLE,,NA,,Autolus Limited
+NCT07856758,NOT_YET_RECRUITING,,NA,20.0,M.D. Anderson Cancer Center
+NCT02013167,TERMINATED,,PHASE3,405.0,Amgen
+NCT00905398,TERMINATED,The study was terminated due to excessive toxicity and low compliance to the protocol scheme.,PHASE1;PHASE2,8.0,Rony Schaffel
+NCT01219816,COMPLETED,,PHASE2,57.0,Nantes University Hospital
+NCT00529763,COMPLETED,,PHASE2,121.0,Bristol-Myers Squibb
+NCT04646304,COMPLETED,,NA,26.0,Ottawa Hospital Research Institute
+NCT05322850,RECRUITING,,PHASE1;PHASE2,40.0,University of Florida
+NCT05455268,COMPLETED,,NA,51.0,Universiti Kebangsaan Malaysia Medical Centre
+NCT01430390,ACTIVE_NOT_RECRUITING,,PHASE1,19.0,Memorial Sloan Kettering Cancer Center
+NCT00900068,TERMINATED,,NA,9.0,OHSU Knight Cancer Institute
+NCT01149915,COMPLETED,,PHASE1,40.0,Threshold Pharmaceuticals
+NCT00154349,COMPLETED,,PHASE2,8.0,Novartis Pharmaceuticals
+NCT02708108,COMPLETED,,NA,40.0,Children's Hospital Los Angeles
+NCT04996160,COMPLETED,,PHASE1,2.0,Tanja Andrea Gruber
+NCT05451979,RECRUITING,,NA,10.0,University of Alberta
+NCT00006379,COMPLETED,,PHASE2,58.0,Case Comprehensive Cancer Center
+NCT04150497,ACTIVE_NOT_RECRUITING,,PHASE1;PHASE2,45.0,Cellectis S.A.
+NCT00769613,UNKNOWN,,PHASE1,20.0,Milton S. Hershey Medical Center
+NCT00005603,COMPLETED,,PHASE3,276.0,Children's Oncology Group
+NCT03615105,TERMINATED,Low accrual,PHASE2,9.0,Memorial Sloan Kettering Cancer Center
+NCT00504205,TERMINATED,Withdrawn as trial was never activated by SuperGen,NA,30.0,"Astex Pharmaceuticals, Inc."
+NCT05032183,TERMINATED,The study was terminated early due to slow enrollment.,PHASE1;PHASE2,4.0,M.D. Anderson Cancer Center
+NCT06220097,ACTIVE_NOT_RECRUITING,,PHASE2,28.0,"Union Hospital, Tongji Medical College, Huazhong University of Science and Technology"
+NCT04595162,NOT_YET_RECRUITING,,PHASE1,12.0,Peking University Third Hospital
+NCT05707273,ACTIVE_NOT_RECRUITING,,PHASE1,18.0,City of Hope Medical Center
+NCT05800210,RECRUITING,,PHASE2,20.0,University of Florida
+NCT00003913,COMPLETED,,PHASE2,390.0,Fred Hutchinson Cancer Center
+NCT04303520,UNKNOWN,,PHASE1,20.0,The Second Affiliated Hospital of Henan University of Traditional Chinese Medicine
+NCT04191941,UNKNOWN,,EARLY_PHASE1,9.0,Timmune Biotech Inc.
+NCT03678454,COMPLETED,,NA,80.0,Incyte Biosciences Benelux
+NCT04675918,RECRUITING,,NA,500.0,Jimena del Castillo
+NCT06308588,RECRUITING,,PHASE1;PHASE2,40.0,M.D. Anderson Cancer Center
+NCT00004862,COMPLETED,,PHASE1,24.0,National Cancer Institute (NCI)
+NCT03568266,RECRUITING,,NA,500.0,University of Southern California
+NCT04364451,UNKNOWN,,NA,90.0,Aristotle University Of Thessaloniki
+NCT06336395,RECRUITING,,PHASE2,500.0,"National University Hospital, Singapore"
+NCT03476239,COMPLETED,,PHASE3,121.0,Amgen
+NCT05474170,COMPLETED,,NA,28.0,Geneve TEAM Ambulances
+NCT00187083,COMPLETED,,PHASE3,40.0,St. Jude Children's Research Hospital
+NCT00006251,COMPLETED,,PHASE1;PHASE2,21.0,Fred Hutchinson Cancer Center
+NCT01326702,COMPLETED,,PHASE1;PHASE2,43.0,National Cancer Institute (NCI)
+NCT03934372,RECRUITING,,PHASE1;PHASE2,70.0,Incyte Biosciences International Sàrl
+NCT00923442,ENROLLING_BY_INVITATION,,NA,550.0,National Cancer Institute (NCI)
+NCT06253637,ACTIVE_NOT_RECRUITING,,PHASE2,31.0,Gruppo Italiano Malattie EMatologiche dell'Adulto
+NCT00882076,TERMINATED,study closed prematurely,PHASE1,22.0,Milton S. Hershey Medical Center
+NCT00005797,COMPLETED,,PHASE2,125.0,H. Lee Moffitt Cancer Center and Research Institute
+NCT00281879,TERMINATED,,PHASE2,200.0,OHSU Knight Cancer Institute
+NCT05909059,RECRUITING,,PHASE2,20.0,"Northside Hospital, Inc."
+NCT07975591,RECRUITING,,NA,250.0,University of Sydney
+NCT00003397,COMPLETED,,PHASE2,25.0,"University of Maryland, Baltimore"
+NCT02336282,COMPLETED,,NA,53.0,St. Jude Children's Research Hospital
+NCT02447718,COMPLETED,,PHASE4,156.0,Canadian Immunization Research Network
+NCT00439296,TERMINATED,The study was stopped due to poor accrual and lack of funding.,PHASE1;PHASE2,9.0,Therapeutic Advances in Childhood Leukemia Consortium
+NCT00217646,COMPLETED,,PHASE1,36.0,National Cancer Institute (NCI)
+NCT00935090,ACTIVE_NOT_RECRUITING,,NA,,Barbara Ann Karmanos Cancer Institute
+NCT00899496,COMPLETED,,NA,54.0,Wake Forest University Health Sciences
+NCT01500161,TERMINATED,Insufficient accruals,PHASE2,1.0,Texas Oncology Cancer Center
+NCT00964821,COMPLETED,,NA,459.0,City of Hope Medical Center
+NCT00920842,COMPLETED,,NA,244.0,Fred Hutchinson Cancer Center
+NCT04678869,ACTIVE_NOT_RECRUITING,,NA,313.0,"University College, London"
+NCT01663766,TERMINATED,"PIs agreed no safety signals were shown, drug did not appear to lessen the risk of preventing GVHD no further patients would be enrolled",PHASE1,12.0,Gilead Sciences
+NCT04343027,WITHDRAWN,Withdrawn project - did not progress to enrollment.,NA,0.0,NYU Langone Health
+NCT07637929,NOT_YET_RECRUITING,,NA,200.0,"Chongqing Precision Biotech Co., Ltd"
+NCT00642031,COMPLETED,,PHASE1,20.0,"Prescient Therapeutics, Ltd."
+NCT02109224,TERMINATED,Inadequate accrual rate,PHASE1,72.0,National Cancer Institute (NCI)
+NCT01619761,UNKNOWN,,PHASE1,13.0,M.D. Anderson Cancer Center
+NCT04311866,WITHDRAWN,Lack of material for treatment of the patients,NA,0.0,Universidad Autonoma de Nuevo Leon
+NCT04029688,TERMINATED,Study was terminated by the sponsor based on insufficient tolerability and efficacy to proceed beyond Part 1b.,PHASE1;PHASE2,38.0,Hoffmann-La Roche
+NCT01159028,COMPLETED,,PHASE1,60.0,"Bio-Path Holdings, Inc."
+NCT06035614,COMPLETED,,NA,50.0,Clarteis
+NCT00408681,COMPLETED,,NA,20.0,Fred Hutchinson Cancer Center
+NCT00002481,UNKNOWN,,PHASE2,,St. Luke's Medical Center
+NCT00844298,COMPLETED,,PHASE2,91.0,Asan Medical Center
+NCT00630565,TERMINATED,Slow Accrual,PHASE2;PHASE3,12.0,"Masonic Cancer Center, University of Minnesota"
+NCT01615809,COMPLETED,,PHASE2,32.0,Fundació Sant Joan de Déu
+NCT00596999,UNKNOWN,,NA,6.0,Celgene Corporation
+NCT04399863,COMPLETED,,NA,10.0,Assistance Publique - Hôpitaux de Paris
+NCT02141828,COMPLETED,,PHASE1,18.0,"Epizyme, Inc."
+NCT02728700,TERMINATED,Accrual factor,PHASE1,1.0,Stanford University
+NCT00149136,UNKNOWN,,PHASE2,30.0,Hospices Civils de Lyon
+NCT06754267,RECRUITING,,PHASE2,36.0,First Affiliated Hospital of Zhejiang University
+NCT04735211,UNKNOWN,,NA,260.0,Guillermo Ceniza Bordallo
+NCT04554381,UNKNOWN,,PHASE1,50.0,Assiut University
+NCT00534430,COMPLETED,,PHASE2,30.0,City of Hope Medical Center
+NCT03674411,ACTIVE_NOT_RECRUITING,,PHASE2,22.0,"Masonic Cancer Center, University of Minnesota"
+NCT00674193,COMPLETED,,NA,158.0,Children's Oncology Group
+NCT01393249,COMPLETED,,NA,31.0,"Copenhagen University Hospital, Rigshospitalet"
+NCT00006020,COMPLETED,,PHASE2,35.0,SWOG Cancer Research Network
+NCT01217723,UNKNOWN,,PHASE3,198.0,McMaster University
+NCT00237627,COMPLETED,,PHASE1;PHASE2,107.0,UNC Lineberger Comprehensive Cancer Center
+NCT00776373,TERMINATED,,PHASE1;PHASE2,4.0,Abramson Cancer Center at Penn Medicine
+NCT04669210,COMPLETED,,PHASE2,128.0,St. Petersburg State Pavlov Medical University
+NCT05029531,RECRUITING,,PHASE3,80.0,"Federal Research Institute of Pediatric Hematology, Oncology and Immunology"
+NCT00795769,COMPLETED,,PHASE2,49.0,Fred Hutchinson Cancer Center
+NCT01230983,COMPLETED,,PHASE3,573.0,Children's Oncology Group
+NCT05277753,TERMINATED,,PHASE1,10.0,Shenzhen Geno-Immune Medical Institute
+NCT06591195,UNKNOWN,,NA,126.0,Radboud University Medical Center
+NCT03670966,RECRUITING,,PHASE1;PHASE2,30.0,Fred Hutchinson Cancer Center
+NCT00107354,COMPLETED,,PHASE1,,Fred Hutchinson Cancer Center
+NCT03733249,TERMINATED,,PHASE1;PHASE2,187.0,Bellicum Pharmaceuticals
+NCT06107478,UNKNOWN,,NA,181.0,Centre Leon Berard
+NCT05523661,UNKNOWN,,PHASE1,15.0,"Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine"
+NCT00003270,COMPLETED,,PHASE2,20.0,Roswell Park Cancer Institute
+NCT06481241,RECRUITING,,NA,77.0,"Institute of Hematology & Blood Diseases Hospital, China"
+NCT01724879,COMPLETED,,PHASE2,19.0,Goethe University
+NCT01150669,COMPLETED,,NA,18.0,Children's Oncology Group
+NCT00187005,TERMINATED,Toxicity,PHASE3,53.0,St. Jude Children's Research Hospital
+NCT05268003,TERMINATED,\< 75% participation,PHASE2,4.0,M.D. Anderson Cancer Center
+NCT02795520,TERMINATED,slow patient accrual,PHASE1;PHASE2,32.0,"OncoTherapy Science, Inc."
+NCT02845882,ACTIVE_NOT_RECRUITING,,PHASE3,150.0,"Children's Cancer Group, China"
+NCT05727683,UNKNOWN,,PHASE1,33.0,"Shanghai Ming Ju Biotechnology Co., Ltd."
+NCT00416351,COMPLETED,,PHASE1;PHASE2,29.0,Memorial Sloan Kettering Cancer Center
+NCT01005277,COMPLETED,,NA,2000.0,Children's Oncology Group
+NCT03854994,UNKNOWN,,PHASE1,10.0,Yan'an Affiliated Hospital of Kunming Medical University
+NCT03518112,TERMINATED,Due to Competing Studies,PHASE2,6.0,M.D. Anderson Cancer Center
+NCT02265731,COMPLETED,,PHASE1;PHASE2,38.0,AbbVie
+NCT03760237,COMPLETED,,NA,84.0,Abramson Cancer Center at Penn Medicine
+NCT06390319,RECRUITING,,PHASE2,100.0,St. Jude Children's Research Hospital
+NCT00005967,COMPLETED,,PHASE1,36.0,National Cancer Institute (NCI)
+NCT05498402,COMPLETED,,NA,34.0,Geneve TEAM Ambulances
+NCT07356245,RECRUITING,,PHASE2,44.0,Ohio State University Comprehensive Cancer Center
+NCT04770922,COMPLETED,,NA,80.0,"Cipherome, Inc."
+NCT00328237,UNKNOWN,,PHASE2,20.0,Colorado Blood Cancer Institute
+NCT00466895,COMPLETED,,PHASE1,37.0,Leslie Andritsos
+NCT07570173,RECRUITING,,PHASE2;PHASE3,340.0,Merck Sharp & Dohme LLC
+NCT00022451,COMPLETED,,PHASE1,,National Institutes of Health Clinical Center (CC)
+NCT04629729,ACTIVE_NOT_RECRUITING,,PHASE1,54.0,Fate Therapeutics
+NCT02670252,COMPLETED,,PHASE3,550.0,"Nanfang Hospital, Southern Medical University"
+NCT00100152,TERMINATED,,PHASE1,50.0,Merck Sharp & Dohme LLC
+NCT04825548,COMPLETED,,NA,27.0,Aarhus University Hospital
+NCT05818644,COMPLETED,,NA,583.0,University Medical Center Groningen
+NCT05809284,RECRUITING,,NA,50.0,"University College, London"
+NCT00003963,COMPLETED,,PHASE2,14.0,Jonsson Comprehensive Cancer Center
+NCT01735604,UNKNOWN,,PHASE1;PHASE2,50.0,Chinese PLA General Hospital
+NCT07795099,NOT_YET_RECRUITING,,NA,30.0,LanZhou University
+NCT01137747,COMPLETED,,PHASE1,18.0,Washington University School of Medicine
+NCT00002818,COMPLETED,,PHASE1,15.0,Virginia Commonwealth University
+NCT07072585,NOT_YET_RECRUITING,,PHASE2;PHASE3,1708.0,Children's Oncology Group
+NCT06141304,UNKNOWN,,PHASE2,28.0,The First Hospital of Jilin University
+NCT01137825,RECRUITING,,NA,3000.0,UNC Lineberger Comprehensive Cancer Center
+NCT05340985,UNKNOWN,,PHASE4,54.0,Tehran University of Medical Sciences
+NCT00878189,COMPLETED,,PHASE1,72.0,Pfizer
+NCT00368355,COMPLETED,,PHASE2,46.0,Baylor College of Medicine
+NCT00789776,COMPLETED,,PHASE1;PHASE2,41.0,Fred Hutchinson Cancer Center
+NCT00555048,TERMINATED,Low accrual,PHASE1;PHASE2,1.0,Fred Hutchinson Cancer Center
+NCT05597085,COMPLETED,,NA,32.0,Pfizer
+NCT06481735,RECRUITING,,PHASE1;PHASE2,30.0,Chinese PLA General Hospital
+NCT04195347,RECRUITING,,PHASE1;PHASE2,42.0,St. Jude Children's Research Hospital
+NCT05563545,COMPLETED,,PHASE1,2.0,"Shanghai Simnova Biotechnology Co.,Ltd."
+NCT00008307,UNKNOWN,,PHASE2,52.0,Herbert Irving Comprehensive Cancer Center
+NCT00052936,COMPLETED,,PHASE3,1506.0,German High-Grade Non-Hodgkin's Lymphoma Study Group
+NCT06947044,ACTIVE_NOT_RECRUITING,,NA,60.0,Donald Arnold
+NCT01626664,COMPLETED,,PHASE2,71.0,"Kyowa Kirin, Inc."
+NCT02443831,RECRUITING,,PHASE1,50.0,"University College, London"
+NCT00726830,TERMINATED,Low Accrual.,NA,1.0,M.D. Anderson Cancer Center
+NCT05376111,RECRUITING,,PHASE2,28.0,The First Affiliated Hospital of Soochow University
+NCT03339700,UNKNOWN,,PHASE2,15.0,Instituto Nacional de Ciencias Medicas y Nutricion Salvador Zubiran
+NCT00742495,TERMINATED,Slow Recruitment,PHASE1;PHASE2,2.0,Mundipharma Research Limited
+NCT04603872,UNKNOWN,,EARLY_PHASE1,120.0,Zhejiang University
+NCT01607892,COMPLETED,,PHASE1,286.0,Karyopharm Therapeutics Inc
+NCT07723911,NOT_YET_RECRUITING,,PHASE3,212.0,"Institute of Hematology & Blood Diseases Hospital, China"
+NCT00646139,COMPLETED,,PHASE1,7.0,Roswell Park Cancer Institute
